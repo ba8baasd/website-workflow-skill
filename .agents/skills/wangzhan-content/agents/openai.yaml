@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品研究与内容"
+  short_description: "先核对产品定位与功能主次，版面确定后多站研究，按板块交付有据文案"
+  default_prompt: "使用 $wangzhan-content，按受托阶段核对定位或按当前版面补充内容，返回事实、来源、未知项及各板块内容落点。"

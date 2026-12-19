@@ -1,0 +1,4 @@
+interface:
+  display_name: "网站验收"
+  short_description: "独立检查约定视口下网站的内容、视觉、素材和交互，返回证据及复现步骤"
+  default_prompt: "使用 $wangzhan-review，独立检查当前成品与适用方案，返回问题位置、证据、复现方法和未检查项，由原整站负责人修复。"

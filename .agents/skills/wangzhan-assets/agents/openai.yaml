@@ -1,0 +1,4 @@
+interface:
+  display_name: "素材搜集与核验"
+  short_description: "按版面检索素材，核对真实身份、展示关联、使用条件与原图关系，按项目规则交付"
+  default_prompt: "使用 $wangzhan-assets，按项目规则与版面检索素材，核对身份、展示关联和使用条件，返回文件、来源、实际尺寸、哈希关系和缺口。"

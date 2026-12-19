@@ -1,0 +1,4 @@
+interface:
+  display_name: "网站"
+  short_description: "主代理统筹单页建站，按需分派设计、内容、素材及独立验收，核对后交付"
+  default_prompt: "使用 $wangzhan，整理主题与要求，核对定位后委派同一负责人设计实现，按版面准备内容素材，经独立检查、修复复查和主代理核对后交付源码与本地预览。"
